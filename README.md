@@ -64,7 +64,6 @@ nor evidence that any board is certified or supported yet.
 
 ## Contribution and license
 
-Contributions should contain only code that can lawfully be released; never
-include private Realer backend code, credentials or device/user data. See
-SECURITY.md for precautions. License: Apache-2.0, applicable to this
-new repository's original code only, not the Realer platform.
+Contributions are welcome. See [SECURITY.md](SECURITY.md) for security guidance.
+
+This project is licensed under the [Apache License 2.0](LICENSE).
